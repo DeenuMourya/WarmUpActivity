@@ -7,14 +7,14 @@ int main()
     
     int i =0,j=0;
     while(j!=s.length()){
-        while(s[j]!=' '&& j<s.length()){
+        while(j<s.length()&& s[j]!=' '){
             s[i++]=s[j++];
         }
         while(s[j]==' '){
             j++;
         }
         if(j<s.length())
-        {while(i<s.length())s[i++] = ' ';}
+        {while(i<s.length())s[i++] = ' ';}//due
         s[i++] = ' ';
 
     }
