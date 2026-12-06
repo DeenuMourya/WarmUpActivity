@@ -14,7 +14,7 @@ int main()
             j++;
         }
         if(j<s.length())
-        {while(i<s.length())s[i++] = ' ';}//due
+        {while(i<s.length())s[i++] = ' ';}//due not completed questions 38,37,29,30,31,32,8
         s[i++] = ' ';
 
     }
